@@ -1,56 +1,43 @@
-# Progress Tracker
-
-## Roadmap
-
 ```mermaid
 gantt
-    title Java Learning & OOP Progress Tracker
+    title Backend Engineering Roadmap - 12 Weeks
     dateFormat YYYY-MM-DD
-    axisFormat %b %d
-    todayMarker stroke-width:2px,stroke:#f59e0b,opacity:0.8
+    axisFormat %d %b
 
-    section Fundamentals & Syntax
-    Methods, static vs instance, pass-by-value   :done, f1, 2026-11-29, 3d
-    Strings, StringBuilder, & Loops              :done, f2, 2026-12-02, 4d
-    Arrays & Basic Problem Solving               :done, f3, 2026-12-06, 4d
-    Chapters 1 & 2 Catch-up                      :done, f4, 2026-12-10, 4d
-    Git Setup & .gitignore (*.class)             :done, f5, 2026-12-17, 1d
+    section Java Foundations
+    Syntax and Control Flow          :j1, 2026-12-21, 2w
+    Arrays and Strings               :j2, after j1, 1w
+    Object Oriented Programming      :j3, 2027-01-11, 2w
+    Exception Handling               :j4, 2027-01-18, 1w
+    Collections Framework            :j5, 2027-01-25, 2w
 
-    section Encapsulation & Packages
-    Classes, Objects, new & Constructors         :done, o1, 2026-12-14, 2d
-    Access Modifiers (pub/prot/def/priv)         :done, o2, 2026-12-16, 2d
-    Getters, Setters & Encapsulation             :done, o3, 2026-12-17, 2d
-    Packages & Imports (java.lang, custom)       :done, o4, 2026-12-18, 1d
+    section DSA
+    Arrays and Strings                :d1, 2026-12-21, 3w
+    Searching and Sorting              :d2, 2027-01-11, 2w
+    Linked Lists                       :d3, 2027-01-25, 2w
+    Stacks and Queues                  :d4, 2027-02-08, 2w
+    Recursion and HashMaps             :d5, 2027-02-22, 2w
 
-    section Inheritance (Current Focus)
-    Single & Hierarchical Inheritance (extends)  :active, i1, 2026-12-18, 2d
-    super Keyword (constructor, field, method)   :active, i2, 2026-12-19, 2d
-    Inheritance Practice Exercises               :i3, after i2, 2d
+    section SQL and DBMS
+    SQL Fundamentals                   :s1, 2027-01-04, 2w
+    Filtering and Joins                :s2, 2027-01-18, 2w
+    Database Design                    :s3, 2027-02-01, 2w
+    Normalization                      :s4, 2027-02-08, 1w
+    Transactions and Indexing           :s5, 2027-02-15, 2w
 
-    section Remaining OOP Pillars
-    Polymorphism (Overloading & Overriding)      :p1, after i3, 3d
-    Runtime Polymorphism & instanceof            :p2, after p1, 2d
-    Abstraction (Abstract Classes)               :p3, after p2, 2d
-    Interfaces & Multiple Inheritance            :p4, after p3, 2d
-    Employee OOP Mini-Challenge                  :p5, after p4, 2d
+    section Backend Development
+    HTTP and REST Fundamentals         :b1, 2027-02-01, 1w
+    Spring Boot Basics                 :b2, 2027-02-08, 2w
+    CRUD REST API                      :b3, 2027-02-22, 2w
+    PostgreSQL Integration             :b4, 2027-03-08, 2w
 
-    section Next Java Topics (Adjust to Syllabus)
-    Exception Handling (try/catch/finally)       :a1, after p5, 3d
-    File I/O & Streams                           :a2, after a1, 3d
-    Collections Framework (List, Set, Map)       :a3, after a2, 5d
-    Multithreading Basics                        :a4, after a3, 3d
-    Final Revision & Mini Project                :a5, after a4, 5d
+    section Project Development
+    Define Project Requirements        :p1, 2027-02-22, 1w
+    Database Schema Design             :p2, 2027-03-01, 1w
+    Build Inventory Backend            :p3, 2027-03-08, 2w
+    Testing and Documentation          :p4, 2027-03-22, 1w
 
-```
-
-## Skill / Topic Tree
-
-```mermaid
-flowchart LR
-    A[Start]:::done --> B[Core Concepts]:::done
-    B --> C[Current Focus]:::active
-    C --> D[Next Goal]
-
-    classDef done fill:#2ea44f,stroke:#1b1f23,color:#fff
-    classDef active fill:#dbab09,stroke:#1b1f23,color:#002
+    section Review
+    DSA Revision                       :r1, 2027-03-15, 2w
+    Portfolio and GitHub Review        :r2, 2027-03-22, 1w
 ```
